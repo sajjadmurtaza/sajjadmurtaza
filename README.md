@@ -14,7 +14,7 @@ MS Computer Science · TU Berlin · Berlin, Germany
 <a href="https://sajjadmurtaza.wordpress.com/"><img src="https://img.shields.io/badge/Blog-0D1117?style=flat-square&logo=wordpress&logoColor=00D9FF" alt="Blog" /></a>
 <a href="https://ieeexplore.ieee.org/document/8846983"><img src="https://img.shields.io/badge/IEEE-0D1117?style=flat-square&logo=ieee&logoColor=00D9FF" alt="IEEE" /></a>
 <a href="https://github.com/sajjadmurtaza?tab=followers"><img src="https://img.shields.io/github/followers/sajjadmurtaza?style=flat-square&color=0D1117&labelColor=0D1117" alt="GitHub followers" /></a>
-
+<a href="https://oneshoplink.com/"><img src="https://img.shields.io/badge/oneshoplink.com-blue" /></a>
 </div>
 
 ---
